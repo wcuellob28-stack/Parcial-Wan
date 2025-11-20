@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo - Inverhogar</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">Inver<span>hogar</span></div>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalogo.html" class="active">Catálogo</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="cart">🛒 <span id="cart-count">0</span></div>
+      </nav>
+      <div class="menu-toggle">☰</div>
+    </div>
+  </header>
+
+  <section class="catalogo section">
+    <div class="container">
+      <h1>Nuestro Catálogo</h1>
+      <div class="products-grid">
+
+        <!-- Producto 1 -->
+        <div class="product-card">
+          <img src="cama1.jpg" alt="Cama Tanner Royale">
+          <div class="product-info">
+            <h3>Cama “Tanner Royale”</h3>
+            <p>Estructura en MDF de alta densidad, base metálica dorada y cabecero tapizado en cuero eco premium. Diseño minimalista y sofisticado.</p>
+            <div class="price">$2.500.000 COP</div>
+            <button class="btn-add" onclick="addToCart()">Añadir al carrito</button>
+          </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="product-card">
+          <img src="comedor1.jpg" alt="Juego de Comedor Imperial Luxe">
+          <div class="product-info">
+            <h3>Juego de Comedor “Imperial Luxe”</h3>
+            <p>Mesa con tope en mármol sintético premium, base acanalada con detalles dorados y sillas en velvet antimanchas.</p>
+            <div class="price">$3.200.000 COP</div>
+            <button class="btn-add" onclick="addToCart()">Añadir al carrito</button>
+          </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="product-card">
+          <img src="sofa.html.jpg" alt="Sofá GeoLuxe Curvo">
+          <div class="product-info">
+            <h3>Sofá “GeoLuxe Curvo”</h3>
+            <p>Sofá de diseño curvo en espuma de alta densidad, tapizado en tela tipo cuero eco premium, suave y fácil de limpiar.</p>
+            <div class="price">$2.000.000 COP</div>
+            <button class="btn-add" onclick="addToCart()">Añadir al carrito</button>
+          </div>
+        </div>
+
+        <!-- Producto 4 -->
+        <div class="product-card">
+          <img src="cama2.jpg" alt="Cama Diamond Elite">
+          <div class="product-info">
+            <h3>Cama “Diamond Elite”</h3>
+            <p>Cama en MDF de alta densidad con detalles geométricos en relieve y acabado metálico satinado.</p>
+            <div class="price">$1.500.000 COP</div>
+            <button class="btn-add" onclick="addToCart()">Añadir al carrito</button>
+          </div>
+        </div>
+
+        <!-- Producto 5 -->
+        <div class="product-card">
+          <img src="comedor2.jpg" alt="Comedor Elegance Gold">
+          <div class="product-info">
+            <h3>Comedor “Elegance Gold” (4 puestos)</h3>
+            <p>Mesa en superficie tipo mármol y base dorada. Sillas tapizadas en tela premium texturizada.</p>
+            <div class="price">$2.390.000 COP</div>
+            <button class="btn-add" onclick="addToCart()">Añadir al carrito</button>
+          </div>
+        </div>
+
+        <!-- Producto 6 -->
+        <div class="product-card">
+          <img src="sala.jpg" alt="Sala Urban Soft">
+          <div class="product-info">
+            <h3>Sala “Urban Soft” (3 piezas)</h3>
+            <p>Juego de sala tapizado en tela acolchada tono marfil. Incluye sofá doble, dos poltronas y mesa central.</p>
+            <div class="price">$2.450.000 COP</div>
+            <button class="btn-add" onclick="addToCart()">Añadir al carrito</button>
+          </div>
+        </div>
+
+        <!-- Producto 7 -->
+        <div class="product-card">
+          <img src="comedor4.jpg" alt="Comedor Imperial Luxe 6 puestos">
+          <div class="product-info">
+            <h3>Comedor “Imperial Luxe” (6 puestos)</h3>
+            <p>Mesa de superficie cristalizada y base champagne. Sillas tapizadas en tela premium acolchada.</p>
+            <div class="price">$3.950.000 COP</div>
+            <button class="btn-add" onclick="addToCart()">Añadir al carrito</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Inverhogar. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

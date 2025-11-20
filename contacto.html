@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Inverhogar</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  
+  <header class="header">
+    <div class="container">
+      <div class="logo">Inver<span>hogar</span></div>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+        <div class="cart">Carrito <span id="cart-count">0</span></div>
+      </nav>
+      <div class="menu-toggle">Menú</div>
+    </div>
+  </header>
+
+  <section class="hero-contacto">
+    <div class="container">
+      <h1>Contáctanos</h1>
+      <p>Estamos aquí para ayudarte a crear el hogar de tus sueños</p>
+    </div>
+  </section>
+
+ 
+  <section class="contacto-section section">
+    <div class="container">
+      <div class="contacto-grid">
+
+        
+        <div class="formulario">
+          <h2>Escríbenos</h2>
+          <form action="https://formspree.io/f/tu-codigo-aqui" method="POST">
+            <div class="form-group">
+              <input type="text" name="nombre" placeholder="Tu nombre completo" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" name="telefono" placeholder="Tu celular o teléfono" required>
+            </div>
+            <div class="form-group">
+              <input type="email" name="email" placeholder="Tu correo electrónico" required>
+            </div>
+            <div class="form-group">
+              <textarea name="mensaje" rows="6" placeholder="¿En qué podemos ayudarte? (producto de interés, cotización, etc.)" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Enviar mensaje</button>
+          </form>
+          <p class="form-note">Te responderemos en menos de 24 horas</p>
+        </div>
+
+        
+        <div class="info-contacto">
+          <h2>Nuestra ubicación y horarios</h2>
+          
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Showroom Principal</strong><br>
+              Carrera 43A #1-85, Barrio El Prado<br>
+              Barranquilla, Atlántico - Colombia
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <strong>Teléfono / WhatsApp</strong><br>
+              <a href="https://wa.me/573001234567" target="_blank">+57 300 123 4567</a><br>
+              <a href="https://wa.me/573001234568" target="_blank">+57 300 123 4568</a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Correo</strong><br>
+              <a href="mailto:ventas@inverhogar.co">ventas@inverhogar.co</a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>Horarios</strong><br>
+              Lunes a Viernes: 9:00 a.m. - 6:00 p.m.<br>
+              Sábados: 10:00 a.m. - 5:00 p.m.<br>
+              Domingos y festivos: 11:00 a.m. - 4:00 p.m.
+            </div>
+          </div>
+
+         
+          <div class="mapa">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.349437288105!2d-74.79209268580562!3d10.994346992178948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef5d2e7f0c0e5b7%3A0x8f8e8e8e8e8e8e8e!2sBarranquilla%2C%20Atl%C3%A1ntico!5e0!3m2!1ses!2sve!4v1234567890" 
+              width="100%" 
+              height="300" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+
+          <div class="redes">
+            <a href="#" class="social"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Inverhogar - Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
